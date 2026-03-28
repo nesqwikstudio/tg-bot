@@ -1,0 +1,82 @@
+{
+    "8562547211": {
+        "username": "Weferon",
+        "balance": 100,
+        "click_power": 1,
+        "autoclicker": 0,
+        "nft": [],
+        "level": 1,
+        "completed_tasks": [],
+        "used_promos": [],
+        "click_count": 0,
+        "captcha_required": true,
+        "games": {},
+        "captcha_answer": "9"
+    },
+    "7382847479": {
+        "username": "dev_shal",
+        "balance": 0,
+        "click_power": 1,
+        "autoclicker": 0,
+        "nft": [],
+        "level": 1,
+        "completed_tasks": [],
+        "used_promos": [],
+        "click_count": 0,
+        "captcha_required": false,
+        "games": {}
+    },
+    "8334370251": {
+        "username": "reversal83",
+        "balance": 283,
+        "click_power": 1,
+        "autoclicker": 0,
+        "nft": [],
+        "level": 1,
+        "completed_tasks": [],
+        "used_promos": [],
+        "click_count": 83,
+        "captcha_required": false,
+        "games": {},
+        "captcha_answer": null
+    },
+    "7674377167": {
+        "username": "libriconfiz",
+        "balance": 1,
+        "click_power": 1,
+        "autoclicker": 0,
+        "nft": [],
+        "level": 1,
+        "completed_tasks": [],
+        "used_promos": [],
+        "click_count": 1,
+        "captcha_required": false,
+        "games": {}
+    },
+    "8050172797": {
+        "username": "sonnixq",
+        "balance": 0,
+        "click_power": 1,
+        "autoclicker": 0,
+        "nft": [],
+        "level": 1,
+        "completed_tasks": [],
+        "used_promos": [],
+        "click_count": 0,
+        "captcha_required": false,
+        "games": {}
+    },
+    "8436401286": {
+        "username": "novorsky",
+        "balance": 64,
+        "click_power": 1,
+        "autoclicker": 0,
+        "nft": [],
+        "level": 1,
+        "completed_tasks": [],
+        "used_promos": [],
+        "click_count": 64,
+        "captcha_required": false,
+        "games": {}
+    }
+}

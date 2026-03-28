@@ -1,0 +1,12 @@
+{
+    "TEST": {
+        "amount": 9999999999,
+        "max_uses": 1,
+        "uses": 1
+    },
+    "BONUS": {
+        "amount": 5000,
+        "max_uses": 10,
+        "uses": 0
+    }
+}
